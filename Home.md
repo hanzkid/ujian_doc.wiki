@@ -1,1 +1,1 @@
-Welcome to the ujian_doc wiki!
+Selamat datang di Dokumentasi / Tutorial Ujian
